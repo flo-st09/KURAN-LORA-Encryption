@@ -1,0 +1,5 @@
+*.h linguist-language=C++
+sdkconfig.* linguist-generated=true
+dependencies.lock linguist-generated=true
+.vscode/* linguist-generated=true
+scripts/* linguist-generated=true
