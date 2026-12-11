@@ -292,7 +292,7 @@ esp_err_t init() {
     replConfig.prompt = "LORA-OS>";
     replConfig.max_history_len = 32;
     replConfig.max_cmdline_length = 128;
-    replConfig.task_stack_size = 4096;
+    replConfig.task_stack_size = 8192;
 
     esp_err_t err = esp_console_new_repl_stdio(&replConfig, &repl);
     if (err != ESP_OK) {

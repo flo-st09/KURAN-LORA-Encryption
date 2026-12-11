@@ -9,6 +9,7 @@
   - `initArduino();` einmal zu Beginn von `app_main()` vor jeder Arduino-API aufrufen.
   - System/RTOS/Treiber/Crypto bevorzugt über ESP-IDF-APIs; Arduino gezielt für Library-Support nutzen.
   - IDF 6.1 beachten: Picolibc Standard, GCC 15 strenger, entfernte Core-Komponenten (z. B. `espressif/cjson`) via `idf_component.yml`.
+  - SD: `src/storage/sdcard.*` (`SPI2_HOST`, Pins in `src/hardware/wiring.h`, Mount `/sdcard`, Befehle `sdinfo`/`sd_mount`/`sd_unmount`/`format_sd --confirm`). REPL-Stack 8192.
 - **Libraries & Config:**
   - Arduino-/PIO-Libs: `lib_deps` in `platformio.ini` (lokale Libs in `lib/`).
   - IDF-Komponenten: `src/idf_component.yml` (oder `components/`).
